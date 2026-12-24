@@ -27,6 +27,9 @@ def build(language, out):
             info = ZipInfo(name if name == "LICENSE" else "natural-dialogue/" + name)
             info.external_attr = 0o100644 << 16
             data = path.read_text(encoding="utf-8").encode("utf-8")
+            # Match the original Windows UI metadata byte for byte for existing installs.
+            if not en and name == "agents/openai.yaml":
+                data = data.replace(b"\n", b"\r\n")
             z.writestr(info, data, compress_type=ZIP_DEFLATED)
     return hashlib.sha256(archive.read_bytes()).hexdigest() + "  " + archive.name
 
