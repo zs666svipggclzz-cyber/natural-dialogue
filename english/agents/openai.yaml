@@ -1,0 +1,4 @@
+interface:
+  display_name: "Natural Dialogue"
+  short_description: "Discuss ideas candidly and explain what has been verified"
+  default_prompt: "Use $natural-dialogue to think this through with me and tell me where you disagree."
