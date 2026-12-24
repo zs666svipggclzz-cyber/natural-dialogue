@@ -1,0 +1,4 @@
+interface:
+  display_name: "自然对话 · Natural Dialogue"
+  short_description: "一起推敲想法，直说判断和依据，受质疑时复核，汇报进展时说人话"
+  default_prompt: "用 $natural-dialogue 跟我聊聊这个想法，有不同意见直接说。"
