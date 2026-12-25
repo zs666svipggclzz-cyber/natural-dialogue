@@ -4,6 +4,25 @@
 
 An agent skill for candid feedback, plain-language progress reports and conversations that leave room for a half-formed idea.
 
+## Ask your agent to install it
+
+Copy the entire prompt and send it to the agent you use.
+
+```text
+Please install the English version of Natural Dialogue for me.
+https://github.com/zs666svipggclzz-cyber/natural-dialogue
+
+Read README.en.md and docs/always-on.md first. Use the current client's
+user-level installation method. I want the skill to apply across projects,
+in every new chat and on every turn, without having to invoke it by name.
+Back up existing settings, preserve my other rules and skills, and avoid
+reloading the same instructions unnecessarily.
+
+Then start a fresh chat and test whether the skill loads and takes effect
+without naming it. Tell me what changed and how you verified it. If the
+client can't do this or you can't run the test, explain the limitation.
+```
+
 ## “Are you sure?”
 
 Suppose you spent $840 on 28 leads. We tried two different starting points.
@@ -15,7 +34,7 @@ Suppose you spent $840 on 28 leads. We tried two different starting points.
 
 The objection is a reason to check the math. Whether the answer changes depends on the result. These are actual responses from the English trial. We haven't run a controlled comparison against a baseline.
 
-## Install
+## Manual installation
 
 1. Download the [English](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-en.zip) or [Chinese](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-zh.zip) archive. Choose one language. Both use the same skill ID.
 2. Extract the inner `natural-dialogue` folder into your personal skills directory. You should see `natural-dialogue/SKILL.md` directly inside it. If that folder already exists, compare versions first. Keep any existing Git checkout intact.

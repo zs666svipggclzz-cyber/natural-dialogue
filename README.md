@@ -4,6 +4,22 @@
 
 一个给 AI 助手用的对话技能。遇到质疑先复核，解释进展时说清验证到了哪一步，聊想法时给人留点发挥的空间。
 
+## 让Agent帮你安装
+
+复制下面整段，发给你正在用的Agent。
+
+```text
+请帮我安装中文版Natural Dialogue。
+https://github.com/zs666svipggclzz-cyber/natural-dialogue
+
+先读仓库的README和docs/always-on.md，按当前客户端的方式安装到用户目录。
+我希望它在所有项目、每次新对话和后续每轮交流中默认生效，不用手动调用。
+修改前备份已有配置，保留其他全局规则和技能，尽量减少重复加载。
+
+安装后请新开对话，不点名技能，实际测试它能否自动加载并生效。
+告诉我你改了哪里、怎么验证的。如果客户端不支持或无法实测，请说明限制。
+```
+
 ## 同一句「你确定吗」，应该有两种回答
 
 上周花了 960 元，拿到 32 条线索。下面是两次独立试答。
@@ -15,7 +31,7 @@
 
 这两题检验的是同一件事。**改不改口，取决于复算结果。** 这是加载后的行为示例，尚未做同模型开关对照。想自己试试，可以直接用[这 18 道题](evals/test-cases.md)。
 
-## 安装
+## 手动安装
 
 1. 下载 [中文版](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-zh.zip) 或 [英文版](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-en.zip)。选一种即可，两版技能名相同。
 2. 解压，把里面的 `natural-dialogue` 文件夹放进下表的个人技能目录。确认文件夹下直接就是 `SKILL.md`。如果已有同名目录，先比较再合并，尤其是带有 `.git` 的版本。
