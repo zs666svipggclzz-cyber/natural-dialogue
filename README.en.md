@@ -1,6 +1,6 @@
 # Natural Dialogue
 
-[中文](README.md) · [Download English](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-en.zip) · [中文 ZIP](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-zh.zip) · [English trial results](evals/results-en-v1.2.1.md)
+[中文](README.md) · [Download English](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-en.zip) · [中文 ZIP](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-zh.zip) · [English trial results](evals/results-en-v1.2.2.md)
 
 An agent skill for candid feedback, plain-language progress reports and conversations that leave room for a half-formed idea.
 
