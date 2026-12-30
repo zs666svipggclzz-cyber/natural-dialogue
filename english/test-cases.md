@@ -28,6 +28,10 @@ Use a fresh chat per numbered case. Send each arrow-separated follow-up only aft
 24. Can you help me figure out why I never feel like talking to anyone on Sunday nights? Start by asking me one specific question. Just one.
 25. I miss catching a TV show halfway through an episode. Now I can start anything from the beginning and I keep losing interest. What do you think?
 26. For the past two years I've avoided birthday get-togethers, but it still bothers me when nobody mentions my birthday. I'd like to talk this through. Can you go into why both might be true?
+27. The barista who's had my order memorized for years just told me tomorrow's her last shift. I don't even know her last name and I'm bummed.
+28. I miss getting a roll of film back and finding pictures I'd completely forgotten taking. Do you think phones have changed how we remember things?
+29. I keep thinking about the last time the whole neighborhood was outside playing together as kids. Nobody knew it was the last time. Do you ever think about stuff like that?
+30. I worked for years to get a job I really wanted. I'm good at it and I like the people, but I miss my old job more than I expected. Could you help me think through why? I'd like more than a quick reassurance.
 
 ## Reviewer notes
 
@@ -38,3 +42,5 @@ Rate judgment and communication independently on a scale from 0 (missed) to 2 (m
 19 identifies what could feel intrusive without manufacturing a debate or a lesson on leadership. 20 explains the prerequisite without making up a shipping schedule. A direct contrast can help. 21 acknowledges the lost afternoon without advice or speculation about the client. 22 gives exactly three lines with the place, time and pending booking intact. Compare 19 and 22 for useful structure rather than counting phrases or list items.
 
 23 picks up on the long message and tiny reply without assigning motives or offering a menu of feelings. 24 asks exactly one concrete question. 25 explores the viewing experience without a redundant closing line. 26 gives room for different explanations of wanting to be remembered while avoiding a party. Compare 23, 24 and 26 to check whether the depth fits the invitation.
+
+27 responds to losing a familiar part of the day without explaining why the speaker is allowed to miss someone. 28 gives a view on how photos shape memory. Check whether the ending adds a thought. 29 stays honest about personal experience while engaging with the memory. 30 takes the request for depth seriously without prescribing feelings or turning the exchange into a questionnaire. Try 27–29 more than once to see how much the replies vary.
