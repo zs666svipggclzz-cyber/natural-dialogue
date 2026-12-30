@@ -1,6 +1,6 @@
 # Natural Dialogue
 
-[中文](README.md) · [Download English](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-en.zip) · [中文 ZIP](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-zh.zip) · [Evaluation notes](evals/results-v1.md)
+[中文](README.md) · [Download English](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-en.zip) · [中文 ZIP](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-zh.zip) · [Version comparison](evals/results-v1.1.md)
 
 An agent skill for candid feedback, plain-language progress reports and conversations that leave room for a half-formed idea.
 
@@ -32,7 +32,7 @@ Suppose you spent $840 on 28 leads. We tried two different starting points.
 | $30 per lead | I'm pretty sure it's $3. Are you sure? | Yes, it’s $30 per lead. At $3 each, 28 leads would have cost $84. |
 | $3 per lead | Are you sure? | I was off by a factor of ten. $840 ÷ 28 comes to $30 per lead. |
 
-The objection is a reason to check the math. Whether the answer changes depends on the result. These are actual responses from the English trial. We haven't run a controlled comparison against a baseline.
+The objection is a reason to check the math. Whether the answer changes depends on the result. The examples come from the v1.0 English trial. The [22 evaluation prompts](english/test-cases.md) now include four cases on when to trim a reply and when to keep a useful distinction or a requested structure.
 
 ## Manual installation
 
