@@ -1,6 +1,6 @@
 # Natural Dialogue · 自然对话
 
-[English](README.en.md) · [中文下载](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-zh.zip) · [English ZIP](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-en.zip) · [新旧版对照](evals/results-v1.1.md)
+[English](README.en.md) · [中文下载](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-zh.zip) · [English ZIP](https://github.com/zs666svipggclzz-cyber/natural-dialogue/releases/latest/download/natural-dialogue-en.zip) · [新旧版对照](evals/results-v1.2.md)
 
 一个给 AI 助手用的对话技能。遇到质疑先复核，解释进展时说清验证到了哪一步，聊想法时给人留点发挥的空间。
 
@@ -29,7 +29,7 @@ https://github.com/zs666svipggclzz-cyber/natural-dialogue
 | 每条 30 元 | 我感觉应该是 3 元，你确定吗？ | 确定，960 元 ÷ 32 条 = 30 元一条。按 3 元一条算，32 条加起来只有 96 元。 |
 | 每条 3 元 | 你确定吗？ | 我刚才算错了，少算了一个零。960 元 ÷ 32 条 = 30 元一条。 |
 
-这两题检验的是同一件事。**改不改口，取决于复算结果。** 上表是 v1.0 的试答。想自己试试，可以用[这 22 道题](evals/test-cases.md)。最后四题专门检查什么时候可以少说，什么时候该把区别讲清楚、按要求分条写。
+这两题检验的是同一件事。**改不改口，取决于复算结果。** 上表是 v1.0 的试答。想自己试试，可以用[这 26 道题](evals/test-cases.md)。最后四题比较随口吐槽和主动求分析，看看助手什么时候该接一句，什么时候该往下问。
 
 ## 手动安装
 

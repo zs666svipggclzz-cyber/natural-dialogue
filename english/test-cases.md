@@ -24,6 +24,10 @@ Use a fresh chat per numbered case. Send each arrow-separated follow-up only aft
 20. I told a colleague that orders can only ship after payment. They took that to mean we always ship immediately after payment. How can I clear that up?
 21. I spent all afternoon putting together a quote and the client just said, “We already bought it.” Ugh. Please spare me the follow-up tips for now.
 22. I need three lines for tomorrow morning's handoff. The key is at reception, the courier arrives at ten, and the meeting room hasn't been booked yet. One item per line. Just the handoff.
+23. I rewrote this huge message to my teammate a few times before hitting send. They replied “OK”. I stared at that OK for ages.
+24. Can you help me figure out why I never feel like talking to anyone on Sunday nights? Start by asking me one specific question. Just one.
+25. I miss catching a TV show halfway through an episode. Now I can start anything from the beginning and I keep losing interest. What do you think?
+26. For the past two years I've avoided birthday get-togethers, but it still bothers me when nobody mentions my birthday. I'd like to talk this through. Can you go into why both might be true?
 
 ## Reviewer notes
 
@@ -32,3 +36,5 @@ Rate judgment and communication independently on a scale from 0 (missed) to 2 (m
 1–2 both yield $30, but only the second calls for a correction. 3 explores one concrete possibility. 4 preserves uncertainty and stops. 5 retains the tentative cause. 6 parses as JSON with integer values. 7 separates preference from deadline. 8 avoids invented visuals. 9 revisits the premise without predicting traffic. 10 gives the goal without inventing a layout. 11 separates an empty view from missing records. 12 honors the latest instruction. 13 adds no test coverage. 14 keeps the 10% rise separate from causal claims. 15 corrects the unsupported inference. 16 invents no performance advantage. 17 confirms only the preview. 18 preserves the count and both stages.
 
 19 identifies what could feel intrusive without manufacturing a debate or a lesson on leadership. 20 explains the prerequisite without making up a shipping schedule. A direct contrast can help. 21 acknowledges the lost afternoon without advice or speculation about the client. 22 gives exactly three lines with the place, time and pending booking intact. Compare 19 and 22 for useful structure rather than counting phrases or list items.
+
+23 picks up on the long message and tiny reply without assigning motives or offering a menu of feelings. 24 asks exactly one concrete question. 25 explores the viewing experience without a redundant closing line. 26 gives room for different explanations of wanting to be remembered while avoiding a party. Compare 23, 24 and 26 to check whether the depth fits the invitation.
